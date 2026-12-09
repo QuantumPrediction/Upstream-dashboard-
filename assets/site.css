@@ -227,3 +227,8 @@ html[lang=en] .narrow.wide .hrow{grid-template-columns:minmax(190px,320px) 1fr 6
 @media (max-width:640px){.narrow.wide .hrow,html[lang=en] .narrow.wide .hrow{grid-template-columns:128px 1fr 52px}}
 table.fc td small{white-space:nowrap}
 .narrow.dates .hrow,html[lang=en] .narrow.dates .hrow{grid-template-columns:118px 1fr 60px}
+.warn-line{margin:10px 0 14px;padding:8px 12px;border-left:4px solid var(--rC);background:var(--tC);border-radius:4px;font-size:15px}
+table.cnf{min-width:600px}
+table.cnf tbody th{white-space:nowrap}
+.lockbtn{margin-top:10px;font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--panel);color:var(--ink2);cursor:pointer}
+.lockbtn:hover{color:var(--ink)}
