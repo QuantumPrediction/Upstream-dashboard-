@@ -8,27 +8,27 @@
   {
    "commodity": "ZK",
    "name": "Copper",
-   "text": "In the worst one-in-ten case the price is above 14,777.19 USD/tonne in 3 months. Probability of ending above today's price: 54.9% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 14,777.19 USD/tonne. Chance of being dearer than today: 54.9%."
   },
   {
    "commodity": "ZU",
    "name": "WTI crude oil",
-   "text": "In the worst one-in-ten case the price is above 109.98 USD/bbl in 3 months. Probability of ending above today's price: 48.3% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 109.98 USD/bbl. Chance of being dearer than today: 48.3%."
   },
   {
    "commodity": "ZG",
    "name": "Gold",
-   "text": "In the worst one-in-ten case the price is above 4,142.00 USD/oz in 3 months. Probability of ending above today's price: 55.2% (Futures-curve estimate). Realised volatility over the last two years has been higher than the model's estimate, so the range may be too narrow (on both sides)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 4,142.00 USD/oz. Chance of being dearer than today: 55.2%. Actual prices have swung more over the last two years than the model estimates, so this range may be too narrow and the price is more likely to end up outside it (on either side)."
   },
   {
    "commodity": "ZB",
    "name": "RBOB gasoline",
-   "text": "In the worst one-in-ten case the price is above 317.99 US¢/gal in 3 months. Probability of ending above today's price: 51.2% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 317.99 US¢/gal. Chance of being dearer than today: 51.2%."
   },
   {
    "commodity": "ZH",
    "name": "Heating oil / ULSD",
-   "text": "In the worst one-in-ten case the price is above 448.85 US¢/gal in 3 months. Probability of ending above today's price: 41.9% (Futures-curve estimate). Range chart: baseline D; decision summary: futures-curve estimate"
+   "text": "In 3 months there is a one-in-ten chance the price is above 448.85 US¢/gal. Chance of being dearer than today: 41.9%. This sentence uses the futures-curve estimate; the price range chart below uses a different method (no change), so the two sets of figures are not identical."
   }
  ],
  "forecasts": [
@@ -180,7 +180,7 @@
    "commodity": "ZH",
    "name": "Heating oil / ULSD",
    "unit": "US¢/gal",
-   "baseline": "No change (EWMA volatility)",
+   "baseline": "No change (range set by recent volatility)",
    "horizons": [
     {
      "months": 1,

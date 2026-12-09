@@ -8,27 +8,27 @@
   {
    "commodity": "ZK",
    "name": "Copper",
-   "text": "In the worst one-in-ten case the price is above 14,667.53 USD/tonne in 3 months."
+   "text": "In 3 months there is a one-in-ten chance the price is above 14,667.53 USD/tonne."
   },
   {
    "commodity": "ZU",
    "name": "WTI crude oil",
-   "text": "In the worst one-in-ten case the price is above 101.40 USD/bbl in 3 months. Probability of ending above today's price: 41.5% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 101.40 USD/bbl. Chance of being dearer than today: 41.5%."
   },
   {
    "commodity": "ZG",
    "name": "Gold",
-   "text": "In the worst one-in-ten case the price is above 4,185.51 USD/oz in 3 months. Probability of ending above today's price: 55.2% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 4,185.51 USD/oz. Chance of being dearer than today: 55.2%."
   },
   {
    "commodity": "ZB",
    "name": "RBOB gasoline",
-   "text": "In the worst one-in-ten case the price is above 288.54 US¢/gal in 3 months. Probability of ending above today's price: 39.8% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 288.54 US¢/gal. Chance of being dearer than today: 39.8%."
   },
   {
    "commodity": "ZH",
    "name": "Heating oil / ULSD",
-   "text": "In the worst one-in-ten case the price is above 412.72 US¢/gal in 3 months. Probability of ending above today's price: 33.0% (Futures-curve estimate)."
+   "text": "In 3 months there is a one-in-ten chance the price is above 412.72 US¢/gal. Chance of being dearer than today: 33.0%."
   }
  ],
  "forecasts": [
@@ -180,7 +180,7 @@
    "commodity": "ZH",
    "name": "Heating oil / ULSD",
    "unit": "US¢/gal",
-   "baseline": "No change (EWMA volatility)",
+   "baseline": "No change (range set by recent volatility)",
    "horizons": [
     {
      "months": 1,

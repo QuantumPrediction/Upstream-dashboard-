@@ -1,44 +1,44 @@
-Linkways Upstream commodity forecast brief
-Data as of 2026-12-01  ·  Generated 2026-12-06 08:15 (HKT)  ·  Public edition  ·  console_v0.4
+Linkways Upstream raw-material price report
+Data up to 2026-12-01  ·  Calculated 2026-12-06 08:15 (HKT)  ·  Public edition  ·  console_v0.4
 Research use only, not investment advice; internal use only
 
-Decision summary
-- Copper: In the worst one-in-ten case the price is above 14,777.19 USD/tonne in 3 months. Probability of ending above today's price: 54.9% (Futures-curve estimate).
-- WTI crude oil: In the worst one-in-ten case the price is above 109.98 USD/bbl in 3 months. Probability of ending above today's price: 48.3% (Futures-curve estimate).
-- Gold: In the worst one-in-ten case the price is above 4,142.00 USD/oz in 3 months. Probability of ending above today's price: 55.2% (Futures-curve estimate). Realised volatility over the last two years has been higher than the model's estimate, so the range may be too narrow (on both sides).
-- RBOB gasoline: In the worst one-in-ten case the price is above 317.99 US¢/gal in 3 months. Probability of ending above today's price: 51.2% (Futures-curve estimate).
-- Heating oil / ULSD: In the worst one-in-ten case the price is above 448.85 US¢/gal in 3 months. Probability of ending above today's price: 41.9% (Futures-curve estimate). Range chart: baseline D; decision summary: futures-curve estimate
+The numbers a buyer should watch
+- Copper: In 3 months there is a one-in-ten chance the price is above 14,777.19 USD/tonne. Chance of being dearer than today: 54.9%.
+- WTI crude oil: In 3 months there is a one-in-ten chance the price is above 109.98 USD/bbl. Chance of being dearer than today: 48.3%.
+- Gold: In 3 months there is a one-in-ten chance the price is above 4,142.00 USD/oz. Chance of being dearer than today: 55.2%. Actual prices have swung more over the last two years than the model estimates, so this range may be too narrow and the price is more likely to end up outside it (on either side).
+- RBOB gasoline: In 3 months there is a one-in-ten chance the price is above 317.99 US¢/gal. Chance of being dearer than today: 51.2%.
+- Heating oil / ULSD: In 3 months there is a one-in-ten chance the price is above 448.85 US¢/gal. Chance of being dearer than today: 41.9%. This sentence uses the futures-curve estimate; the price range chart below uses a different method (no change), so the two sets of figures are not identical.
 
-Today's forecasts
-Copper (ZK) [USD/tonne] — Locked baseline: Futures-curve estimate
-     1 month  2027-01-01  P10    11,231.54  P50    12,382.72  P90    13,651.90  CNY P50 82,522.19 CNY/tonne
-    3 months  2027-03-01  P10    10,596.95  P50    12,513.72  P90    14,777.19  CNY P50 83,395.17 CNY/tonne
-    6 months  2027-06-01  P10    10,033.98  P50    12,710.21  P90    16,100.24  CNY P50 84,704.65 CNY/tonne
-   12 months  2027-12-01  P10     9,374.90  P50    13,103.19  P90    18,314.18  CNY P50 87,323.61 CNY/tonne
-WTI crude oil (ZU) [USD/bbl] — Locked baseline: Futures-curve estimate
-     1 month  2027-01-01  P10        73.61  P50        85.22  P90        98.67  CNY P50 567.96 CNY/bbl
-    3 months  2027-03-01  P10        66.77  P50        85.69  P90       109.98  CNY P50 571.06 CNY/bbl
-    6 months  2027-06-01  P10        60.61  P50        86.42  P90       123.24  CNY P50 575.96 CNY/bbl
-   12 months  2027-12-01  P10        51.81  P50        85.63  P90       141.54  CNY P50 570.68 CNY/bbl
-Gold (ZG) [USD/oz] — Locked baseline: Futures-curve estimate
-     1 month  2027-01-01  P10     3,393.99  P50     3,642.51  P90     3,909.23  CNY P50 780.45 CNY/g
-    3 months  2027-03-01  P10     3,255.55  P50     3,672.13  P90     4,142.00  CNY P50 786.80 CNY/g
-    6 months  2027-06-01  P10     3,131.68  P50     3,716.55  P90     4,410.65  CNY P50 796.32 CNY/g
-   12 months  2027-12-01  P10     2,986.01  P50     3,805.40  P90     4,849.64  CNY P50 815.35 CNY/g
-  ! Realised volatility over the last two years has been higher than the model's estimate, so the range may be too narrow (on both sides)
-RBOB gasoline (ZB) [US¢/gal] — Locked baseline: Futures-curve estimate
-     1 month  2027-01-01  P10       219.19  P50       249.68  P90       284.41  CNY P50 16.64 CNY/gal
-    3 months  2027-03-01  P10       204.03  P50       254.72  P90       317.99  CNY P50 16.98 CNY/gal
-    6 months  2027-06-01  P10       198.42  P50       272.03  P90       372.94  CNY P50 18.13 CNY/gal
-   12 months  2027-12-01  P10       154.34  P50       241.29  P90       377.23  CNY P50 16.08 CNY/gal
-Heating oil / ULSD (ZH) [US¢/gal] — Locked baseline: No change (EWMA volatility)
-     1 month  2027-01-01  P10       318.73  P50       375.57  P90       442.55  CNY P50 25.03 CNY/gal
-    3 months  2027-03-01  P10       283.95  P50       375.57  P90       496.75  CNY P50 25.03 CNY/gal
-    6 months  2027-06-01  P10       252.34  P50       375.57  P90       558.97  CNY P50 25.03 CNY/gal
-   12 months  2027-12-01  P10       213.86  P50       375.57  P90       659.57  CNY P50 25.03 CNY/gal
+Price ranges for the next 1 and 3 months
+Copper (ZK) [USD/tonne] — Method: Futures-curve estimate
+     1 month  2027-01-01  Low    11,231.54  Middle    12,382.72  High    13,651.90  In CNY (middle) 82,522.19 CNY/tonne
+    3 months  2027-03-01  Low    10,596.95  Middle    12,513.72  High    14,777.19  In CNY (middle) 83,395.17 CNY/tonne
+    6 months  2027-06-01  Low    10,033.98  Middle    12,710.21  High    16,100.24  In CNY (middle) 84,704.65 CNY/tonne
+   12 months  2027-12-01  Low     9,374.90  Middle    13,103.19  High    18,314.18  In CNY (middle) 87,323.61 CNY/tonne
+WTI crude oil (ZU) [USD/bbl] — Method: Futures-curve estimate
+     1 month  2027-01-01  Low        73.61  Middle        85.22  High        98.67  In CNY (middle) 567.96 CNY/bbl
+    3 months  2027-03-01  Low        66.77  Middle        85.69  High       109.98  In CNY (middle) 571.06 CNY/bbl
+    6 months  2027-06-01  Low        60.61  Middle        86.42  High       123.24  In CNY (middle) 575.96 CNY/bbl
+   12 months  2027-12-01  Low        51.81  Middle        85.63  High       141.54  In CNY (middle) 570.68 CNY/bbl
+Gold (ZG) [USD/oz] — Method: Futures-curve estimate
+     1 month  2027-01-01  Low     3,393.99  Middle     3,642.51  High     3,909.23  In CNY (middle) 780.45 CNY/g
+    3 months  2027-03-01  Low     3,255.55  Middle     3,672.13  High     4,142.00  In CNY (middle) 786.80 CNY/g
+    6 months  2027-06-01  Low     3,131.68  Middle     3,716.55  High     4,410.65  In CNY (middle) 796.32 CNY/g
+   12 months  2027-12-01  Low     2,986.01  Middle     3,805.40  High     4,849.64  In CNY (middle) 815.35 CNY/g
+  ! Actual prices have swung more over the last two years than the model estimates, so this range may be too narrow and the price is more likely to end up outside it (on either side)
+RBOB gasoline (ZB) [US¢/gal] — Method: Futures-curve estimate
+     1 month  2027-01-01  Low       219.19  Middle       249.68  High       284.41  In CNY (middle) 16.64 CNY/gal
+    3 months  2027-03-01  Low       204.03  Middle       254.72  High       317.99  In CNY (middle) 16.98 CNY/gal
+    6 months  2027-06-01  Low       198.42  Middle       272.03  High       372.94  In CNY (middle) 18.13 CNY/gal
+   12 months  2027-12-01  Low       154.34  Middle       241.29  High       377.23  In CNY (middle) 16.08 CNY/gal
+Heating oil / ULSD (ZH) [US¢/gal] — Method: No change (range set by recent volatility)
+     1 month  2027-01-01  Low       318.73  Middle       375.57  High       442.55  In CNY (middle) 25.03 CNY/gal
+    3 months  2027-03-01  Low       283.95  Middle       375.57  High       496.75  In CNY (middle) 25.03 CNY/gal
+    6 months  2027-06-01  Low       252.34  Middle       375.57  High       558.97  In CNY (middle) 25.03 CNY/gal
+   12 months  2027-12-01  Low       213.86  Middle       375.57  High       659.57  In CNY (middle) 25.03 CNY/gal
 
-Ledger summary
-The ledger holds 212 live predictions across as-of dates 2026-11-30, 2026-12-01; 40 have matured and been scored. Ledger published: 2026-12-03 19:12:09 HKT (UTC+8).
+Forecast record
+The record holds 212 forecasts from publication dates 2026-11-30, 2026-12-01; 40 have come due and been checked. Record published: 2026-12-03 19:12:09 HKT (UTC+8).
 
-Research use only, not investment advice; internal use only. The figures on this page are generated from the computed results and are not edited by hand. The system places no orders and takes no client data. Past backtest results do not indicate future performance.
-Source: Linkways Upstream console, public-edition output (console_v0.4). Following the public edition's definition, this site carries no raw exchange spot-price fields and no hedge calculator. Exchange rate: FRED DEXCHUS.
+For research and reference only, not investment advice; internal use only. The figures on this page are produced automatically from the calculated results and are not edited by hand. The system places no orders and collects no client data. Past test results do not indicate future performance.
+Sources: Linkways Upstream forecasting system, public output (console_v0.4); exchange rates: Federal Reserve H.10; US producer price indexes: U.S. Bureau of Labor Statistics (BLS); international energy prices: World Bank Commodity Price Data (Pink Sheet, CC BY 4.0); China domestic prices and crude oil processing: National Bureau of Statistics of China (market price pages credited to China Statistical Information Service Center and SCI). This site shows no live exchange prices and no hedge calculator.

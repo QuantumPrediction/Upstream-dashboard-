@@ -205,3 +205,25 @@ table.chgs tbody th{font-weight:600;white-space:normal;min-width:9em}
 table.chgs tbody th small{font-weight:400;white-space:nowrap}
 table.chgs td.chg{white-space:nowrap}
 .btn[data-updated] .ago{font-weight:400}
+
+/* in-page links, China market and global macro sections */
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.jump a{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border:1.5px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--brand);font-weight:600}
+.jump a:hover{border-color:var(--brand)}
+details.grp{border-top:1px solid var(--rule);padding:4px 0}
+details.grp:last-of-type{border-bottom:1px solid var(--rule)}
+details.grp>summary{cursor:pointer;padding:10px 0;min-height:44px;font-size:17px}
+table.hist{min-width:560px}
+table.hist tbody th{font-weight:600;white-space:normal;min-width:8em}
+table.hist td.barcell{min-width:210px;white-space:nowrap}
+table.hist td.barcell .lvl{display:inline-block;vertical-align:middle;height:12px;min-width:2px;margin-left:8px;border-radius:0 4px 4px 0;background:var(--pos)}
+table.hist td.barcell b{display:inline-block;min-width:3.6em;text-align:right;font-variant-numeric:tabular-nums}
+dl.stats.mini{margin:10px 0 4px;border-top:0;padding-top:0}
+figure.linec{max-width:640px;overflow-x:auto}
+figure.linec svg{min-width:440px}
+figure.linec .hov{fill:var(--line);stroke:var(--paper);stroke-width:2}
+.narrow.wide .hrow{grid-template-columns:minmax(170px,280px) 1fr 60px}
+html[lang=en] .narrow.wide .hrow{grid-template-columns:minmax(190px,320px) 1fr 60px}
+@media (max-width:640px){.narrow.wide .hrow,html[lang=en] .narrow.wide .hrow{grid-template-columns:128px 1fr 52px}}
+table.fc td small{white-space:nowrap}
+.narrow.dates .hrow,html[lang=en] .narrow.dates .hrow{grid-template-columns:118px 1fr 60px}

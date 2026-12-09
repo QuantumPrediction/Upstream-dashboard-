@@ -45,6 +45,35 @@
       if (ev.key === 'ArrowRight') { at(idx + 1); ev.preventDefault(); }
     });
   });
+  // Line charts: crosshair + one dot + tooltip, pointer or arrow keys.
+  document.querySelectorAll('figure.chart[data-kind=line]').forEach(function(fig){
+    var svg = fig.querySelector('svg'), tip = fig.querySelector('.tip');
+    var pts = JSON.parse(fig.querySelector('.pts').textContent), W = +svg.getAttribute('data-w');
+    var cross = svg.querySelector('.cross'), dot = svg.querySelector('.hov'), idx = pts.length - 1;
+    function at(i){
+      idx = Math.max(0, Math.min(pts.length - 1, i));
+      var p = pts[idx];
+      cross.setAttribute('x1', p.x); cross.setAttribute('x2', p.x); cross.setAttribute('visibility', 'visible');
+      dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y); dot.setAttribute('visibility', 'visible');
+      var k = svg.clientWidth / W, top = svg.getBoundingClientRect().top - fig.getBoundingClientRect().top;
+      show(tip, p.head, p.rest);
+      place(tip, fig, p.x * k, top + p.y * k);
+    }
+    function hide(){
+      cross.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); tip.hidden = true;
+    }
+    svg.addEventListener('pointermove', function(ev){
+      var r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * W;
+      at(Math.round((x - pts[0].x) / (pts[pts.length - 1].x - pts[0].x) * (pts.length - 1)));
+    });
+    svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('focus', function(){ at(idx); });
+    svg.addEventListener('blur', hide);
+    svg.addEventListener('keydown', function(ev){
+      if (ev.key === 'ArrowLeft') { at(idx - 1); ev.preventDefault(); }
+      if (ev.key === 'ArrowRight') { at(idx + 1); ev.preventDefault(); }
+    });
+  });
   // Horizontal bars: one tooltip per row.
   document.querySelectorAll('.hbars').forEach(function(box){
     var tip = box.querySelector('.tip');
