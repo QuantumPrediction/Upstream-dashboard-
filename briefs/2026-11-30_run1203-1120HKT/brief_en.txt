@@ -1,0 +1,43 @@
+Linkways Upstream commodity forecast brief
+Data as of 2026-11-30  ·  Generated 2026-12-03 11:20 (HKT)  ·  Public edition  ·  console_v0.4
+Research use only, not investment advice; internal use only
+
+Decision summary
+- Copper: In the worst one-in-ten case the price is above 14,667.53 USD/tonne in 3 months.
+- WTI crude oil: In the worst one-in-ten case the price is above 101.40 USD/bbl in 3 months. Probability of ending above today's price: 41.5% (Futures-curve estimate).
+- Gold: In the worst one-in-ten case the price is above 4,185.51 USD/oz in 3 months. Probability of ending above today's price: 55.2% (Futures-curve estimate).
+- RBOB gasoline: In the worst one-in-ten case the price is above 288.54 US¢/gal in 3 months. Probability of ending above today's price: 39.8% (Futures-curve estimate).
+- Heating oil / ULSD: In the worst one-in-ten case the price is above 412.72 US¢/gal in 3 months. Probability of ending above today's price: 33.0% (Futures-curve estimate).
+
+Today's forecasts
+Copper (ZK) [USD/tonne] — Locked baseline: Futures-curve estimate
+     1 month  2026-12-30  P10    11,165.77  P50    12,290.75  P90    13,529.07  CNY P50 81,909.22 CNY/tonne
+    3 months  2027-02-28  P10    10,518.16  P50    12,420.77  P90    14,667.53  CNY P50 82,775.72 CNY/tonne
+    6 months  2027-05-30  P10     9,965.82  P50    12,615.80  P90    15,970.42  CNY P50 84,075.47 CNY/tonne
+   12 months  2027-11-30  P10     9,305.13  P50    13,005.86  P90    18,178.40  CNY P50 86,674.98 CNY/tonne
+WTI crude oil (ZU) [USD/bbl] — Locked baseline: Futures-curve estimate
+     1 month  2026-12-30  P10        70.37  P50        81.27  P90        93.86  CNY P50 541.61 CNY/bbl
+    3 months  2027-02-28  P10        61.56  P50        79.01  P90       101.40  CNY P50 526.54 CNY/bbl
+    6 months  2027-05-30  P10        53.08  P50        75.62  P90       107.72  CNY P50 503.95 CNY/bbl
+   12 months  2027-11-30  P10        41.65  P50        68.84  P90       113.78  CNY P50 458.76 CNY/bbl
+Gold (ZG) [USD/oz] — Locked baseline: Futures-curve estimate
+     1 month  2026-12-30  P10     3,433.58  P50     3,680.76  P90     3,945.75  CNY P50 788.65 CNY/g
+    3 months  2027-02-28  P10     3,289.74  P50     3,710.69  P90     4,185.51  CNY P50 795.06 CNY/g
+    6 months  2027-05-30  P10     3,166.06  P50     3,755.58  P90     4,454.88  CNY P50 804.68 CNY/g
+   12 months  2027-11-30  P10     3,017.37  P50     3,845.37  P90     4,900.58  CNY P50 823.92 CNY/g
+RBOB gasoline (ZB) [US¢/gal] — Locked baseline: Futures-curve estimate
+     1 month  2026-12-30  P10       209.56  P50       238.19  P90       270.74  CNY P50 15.87 CNY/gal
+    3 months  2027-02-28  P10       185.14  P50       231.13  P90       288.54  CNY P50 15.40 CNY/gal
+    6 months  2027-05-30  P10       161.01  P50       220.54  P90       302.08  CNY P50 14.70 CNY/gal
+   12 months  2027-11-30  P10       127.53  P50       199.36  P90       311.64  CNY P50 13.29 CNY/gal
+Heating oil / ULSD (ZH) [US¢/gal] — Locked baseline: No change (EWMA volatility)
+     1 month  2026-12-30  P10       308.20  P50       359.12  P90       418.45  CNY P50 23.93 CNY/gal
+    3 months  2027-02-28  P10       275.57  P50       359.12  P90       468.00  CNY P50 23.93 CNY/gal
+    6 months  2027-05-30  P10       246.68  P50       359.12  P90       522.80  CNY P50 23.93 CNY/gal
+   12 months  2027-11-30  P10       210.68  P50       359.12  P90       612.14  CNY P50 23.93 CNY/gal
+
+Ledger summary
+The ledger holds 132 live predictions across as-of dates 2026-11-30; 0 have matured and been scored. Ledger published: 2026-12-03 03:41:30 HKT (UTC+8).
+
+Research use only, not investment advice; internal use only. The figures on this page are generated from the computed results and are not edited by hand. The system places no orders and takes no client data. Past backtest results do not indicate future performance.
+Source: Linkways Upstream console, public-edition output (console_v0.4). Following the public edition's definition, this site carries no raw exchange spot-price fields and no hedge calculator. Exchange rate: FRED DEXCHUS.
